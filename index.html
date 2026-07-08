@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schizophrenia Foundation | City of Boroondara</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* Smooth scrolling and fade-in animations */
+        html { scroll-behavior: smooth; }
+        .fade-in-section { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease-out, transform 0.6s ease-out; }
+        .fade-in-section.is-visible { opacity: 1; transform: translateY(0); }
+        
+        /* Custom styling for the logo SVG */
+        .logo-svg { width: 48px; height: 48px; }
+        
+        /* Responsive font tweaks */
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem !important; }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo & Brand -->
+                <div class="flex items-center space-x-3">
+                    <div class="logo-svg flex-shrink-0">
+                        <!-- Unique SVG Logo: Brain with interconnected light nodes / hope -->
+                        <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="45" fill="#E0F2FE" stroke="#0EA5E9" stroke-width="2"/>
+                            <path d="M35 45 L45 35 L65 55 L75 45" stroke="#0EA5E9" stroke-width="3" stroke-linecap="round"/>
+                            <path d="M40 60 L55 70 L70 60" stroke="#0EA5E9" stroke-width="3" stroke-linecap="round"/>
+                            <circle cx="35" cy="45" r="3" fill="#10B981"/>
+                            <circle cx="45" cy="35" r="3" fill="#10B981"/>
+                            <circle cx="65" cy="55" r="3" fill="#10B981"/>
+                            <circle cx="75" cy="45" r="3" fill="#10B981"/>
+                            <circle cx="40" cy="60" r="3" fill="#10B981"/>
+                            <circle cx="55" cy="70" r="3" fill="#10B981"/>
+                            <circle cx="70" cy="60" r="3" fill="#10B981"/>
+                            <path d="M35 45 L45 35 L65 55 L75 45" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="4 4"/>
+                        </svg>
+                    </div>
+                    <span class="text-lg font-bold text-slate-700 tracking-tight hidden sm:block">Schizophrenia Foundation <span class="text-sm font-normal text-slate-500">| Boroondara</span></span>
+                </div>
+                
+                <!-- Nav Links -->
+                <div class="hidden md:flex space-x-6 text-sm font-medium text-slate-600">
+                    <a href="#mission" class="hover:text-emerald-600 transition">Mission</a>
+                    <a href="#about" class="hover:text-emerald-600 transition">About</a>
+                    <a href="#info" class="hover:text-emerald-600 transition">Information</a>
+                    <a href="#resources" class="hover:text-emerald-600 transition">Resources</a>
+                    <a href="#contact" class="hover:text-emerald-600 transition">Contact</a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-slate-600 hover:text-emerald-600 focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 py-4 space-y-2">
+            <a href="#mission" class="block text-slate-600 hover:text-emerald-600 transition">Mission</a>
+            <a href="#about" class="block text-slate-600 hover:text-emerald-600 transition">About</a>
+            <a href="#info" class="block text-slate-600 hover:text-emerald-600 transition">Information</a>
+            <a href="#resources" class="block text-slate-600 hover:text-emerald-600 transition">Resources</a>
+            <a href="#contact" class="block text-slate-600 hover:text-emerald-600 transition">Contact</a>
+        </div>
+    </nav>
+
+    <!-- 1. Mission Statement -->
+    <section id="mission" class="fade-in-section py-16 md:py-24 bg-gradient-to-br from-blue-50 via-slate-50 to-emerald-50">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-3xl md:text-5xl font-bold text-slate-800 mb-6">Our Mission</h1>
+            <p class="text-lg md:text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed">
+                To spread awareness and education about schizophrenia. We are dedicated to outreach community programs, reducing stigma, and providing compassionate support to individuals, families, and caregivers. We believe in health equity for all.
+            </p>
+            <div class="mt-8 flex justify-center gap-4">
+                <span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-blue-100 text-blue-700"><i class="fas fa-heart mr-2"></i> Support</span>
+                <span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-emerald-100 text-emerald-700"><i class="fas fa-lightbulb mr-2"></i> Education</span>
+                <span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-slate-100 text-slate-700"><i class="fas fa-hand-holding-heart mr-2"></i> Equity</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. About Us -->
+    <section id="about" class="fade-in-section py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="flex-shrink-0">
+                    <!-- REPLACE src WITH YOUR ACTUAL IMAGE PATH -->
+                    <img src="https://ui-avatars.com/api/?name=Bindesh+Patel&size=300&background=random&color=fff" 
+                         alt="Bindesh Patel" 
+                         class="rounded-full shadow-xl w-48 h-48 md:w-56 md:h-56 object-cover border-4 border-emerald-100">
+                </div>
+                <div class="flex-1">
+                    <h2 class="text-3xl font-bold text-slate-800 mb-2">About Us</h2>
+                    <h3 class="text-xl text-emerald-600 font-medium mb-4">Meet Our Founder, Bindesh Patel</h3>
+                    <p class="text-slate-600 leading-relaxed text-lg">
+                        Bindesh Patel holds a Master of Public Health (MPH) from the University of Melbourne. He is an experienced consultant for community health, dedicated to leading various public health programs and advocacy efforts for health equity and equality. His work focuses on bridging gaps in mental healthcare access and reducing stigma through evidence-based education.
+                    </p>
+                    <div class="mt-6 flex gap-4 text-slate-500">
+                        <span class="flex items-center gap-2"><i class="fas fa-graduation-cap text-emerald-500"></i> MPH, UniMelb</span>
+                        <span class="flex items-center gap-2"><i class="fas fa-users text-blue-500"></i> Community Health Consultant</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Information About Schizophrenia -->
+    <section id="info" class="fade-in-section py-16 bg-slate-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-slate-800 mb-8 text-center">Understanding Schizophrenia</h2>
+            
+            <div class="space-y-6">
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+                    <h3 class="text-xl font-semibold text-emerald-700 mb-2">What is it?</h3>
+                    <p class="text-slate-600">Schizophrenia is a chronic mental health condition affecting how a person thinks, feels, and behaves. It is a disorder of brain connectivity, not a personal failing. It alters a person's perception of reality, making it difficult to distinguish between what is real and what is not.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+                    <h3 class="text-xl font-semibold text-blue-700 mb-2">Symptoms & Signs</h3>
+                    <p class="text-slate-600">Symptoms are categorized into three main groups: <strong>Positive symptoms</strong> (hallucinations, delusions, disorganized thinking), <strong>Negative symptoms</strong> (apathy, social withdrawal, emotional flatness), and <strong>Cognitive symptoms</strong> (difficulty concentrating, memory issues). Early warning signs include social withdrawal, declining performance, and unusual thoughts.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+                    <h3 class="text-xl font-semibold text-emerald-700 mb-2">Causes & Triggers</h3>
+                    <p class="text-slate-600">Schizophrenia arises from a complex interplay of <strong>genetic factors</strong>, <strong>brain chemistry</strong> (especially dopamine and glutamate), and <strong>environmental factors</strong> (prenatal stress, childhood trauma, or heavy cannabis use during adolescence). No single cause determines it.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+                    <h3 class="text-xl font-semibold text-blue-700 mb-2">Myths vs. Facts</h3>
+                    <p class="text-slate-600"><span class="font-bold text-red-500">Myth:</span> It means a split personality.<br>
+                    <span class="font-bold text-green-600">Fact:</span> It is not the same as dissociative identity disorder.<br><br>
+                    <span class="font-bold text-red-500">Myth:</span> People with schizophrenia are violent.<br>
+                    <span class="font-bold text-green-600">Fact:</span> They are far more likely to be victims of violence than perpetrators.<br><br>
+                    <span class="font-bold text-red-500">Myth:</span> Recovery is impossible.<br>
+                    <span class="font-bold text-green-600">Fact:</span> Recovery is absolutely possible with the right combination of medication, therapy, and support.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Resources -->
+    <section id="resources" class="fade-in-section py-16 bg-white">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-slate-800 mb-8 text-center">Resources & Educational Materials</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Book -->
+                <div class="bg-slate-50 p-8 rounded-xl shadow-sm border border-slate-200 text-center hover:shadow-md transition">
+                    <i class="fas fa-book-open text-4xl text-emerald-600 mb-4"></i>
+                    <h3 class="text-xl font-semibold text-slate-700">Book: Schizophrenia Explained</h3>
+                    <p class="text-slate-500 mt-2 mb-4">By Bindesh Patel. A comprehensive guide to understanding and navigating the journey.</p>
+                    <!-- REPLACE href WITH YOUR ACTUAL PDF LINK -->
+                    <a href="#" download class="inline-flex items-center gap-2 px-6 py-3 bg-emerald-600 text-white rounded-lg font-medium hover:bg-emerald-700 transition">
+                        <i class="fas fa-file-pdf"></i> Download the Book (PDF)
+                    </a>
+                </div>
+                
+                <!-- Support Networks -->
+                <div class="bg-slate-50 p-8 rounded-xl shadow-sm border border-slate-200 hover:shadow-md transition">
+                    <i class="fas fa-hand-holding-heart text-4xl text-blue-500 mb-4"></i>
+                    <h3 class="text-xl font-semibold text-slate-700">Support Helplines</h3>
+                    <ul class="mt-4 space-y-3 text-slate-600 text-left">
+                        <li class="flex items-center gap-3"><i class="fas fa-phone text-emerald-500"></i> <span><strong>Lifeline (24/7):</strong> 13 11 14</span></li>
+                        <li class="flex items-center gap-3"><i class="fas fa-phone text-emerald-500"></i> <span><strong>Beyond Blue:</strong> 1300 22 4636</span></li>
+                        <li class="flex items-center gap-3"><i class="fas fa-phone text-emerald-500"></i> <span><strong>Local Mental Health Triage:</strong> Call 1300 651 251</span></li>
+                    </ul>
+                    <p class="mt-4 text-sm text-slate-500 italic">Visit your nearest community health center for free outreach programs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Contact Us -->
+    <section id="contact" class="fade-in-section py-16 bg-slate-50">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-slate-800 mb-4 text-center">Get in Touch</h2>
+            <p class="text-slate-500 text-center mb-8">Have questions or want to connect? Reach out to our team.</p>
+            
+            <div class="bg-white p-8 rounded-xl shadow-sm border border-slate-200">
+                <form id="contact-form" class="space-y-6">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-slate-700 mb-1">Your Name</label>
+                        <input type="text" id="name" placeholder="John Doe" required class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:outline-none transition">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-slate-700 mb-1">Email Address</label>
+                        <input type="email" id="email" placeholder="you@example.com" required class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:outline-none transition">
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-slate-700 mb-1">Message</label>
+                        <textarea id="message" rows="4" placeholder="How can we support you?" required class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:outline-none transition"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-medium py-3 rounded-lg transition duration-300">
+                        Send Message
+                    </button>
+                </form>
+                <div class="mt-8 text-center text-slate-600">
+                    <i class="fas fa-envelope text-emerald-500 mr-2"></i> 
+                    <span class="font-medium">Email us directly:</span> 
+                    <a href="mailto:info@boroondaraschizophreniafoundation.org" class="text-blue-600 hover:underline">info@boroondaraschizophreniafoundation.org</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer & Legal Statement -->
+    <footer class="bg-slate-800 text-slate-300 py-10 mt-8">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center space-y-4">
+                <p class="text-sm leading-relaxed max-w-3xl mx-auto">
+                    <span class="font-semibold text-white">Legal Statement:</span> This website is intended for general education and awareness. It is not a substitute for professional diagnosis, medical advice, or treatment. Please consult a licensed healthcare provider for guidance specific to your situation.
+                </p>
+                <div class="h-px bg-slate-600 max-w-md mx-auto my-4"></div>
+                <p class="text-sm">&copy; 2026 Schizophrenia Foundation, City of Boroondara. All rights reserved.</p>
+                <div class="flex justify-center gap-4 pt-2">
+                    <a href="#" class="hover:text-white transition"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="hover:text-white transition"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="hover:text-white transition"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu & Fade-In Effects -->
+    <script>
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Fade-in sections on scroll (Intersection Observer)
+        document.addEventListener('DOMContentLoaded', function() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+
+            const sections = document.querySelectorAll('.fade-in-section');
+            sections.forEach(section => observer.observe(section));
+        });
+
+        // Simple Form Handler (Prevents page reload, displays alert)
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert("Thank you for your message! Our team will reach out shortly.");
+            this.reset();
+        });
+    </script>
+</body>
+</html>
